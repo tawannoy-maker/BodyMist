@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ขอบคุณสำหรับการสั่งซื้อ | Body Scent</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* เฉพาะหน้าขอบคุณ */
+    .thanks {
+      display: flex;
+      align-items: center;
+      min-height: calc(100vh - 80px);
+      min-height: calc(100svh - 80px);
+      text-align: center;
+    }
+    .thanks h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.35; }
+    .thanks .rule,
+    .thanks p { margin-left: auto; margin-right: auto; }
+
+    @media (max-width: 640px) {
+      .thanks {
+        min-height: calc(100vh - 115px);
+        min-height: calc(100svh - 115px);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="thanks">
+    <div class="container">
+      <h1>ขอบคุณสำหรับการสั่งซื้อ</h1>
+      <div class="rule"></div>
+      <p>เราได้รับคำสั่งซื้อของคุณแล้ว และจะติดต่อกลับตามเบอร์โทรหรือ Line ที่ให้ไว้</p>
+      <a class="btn" href="index.html">กลับหน้าแรก</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
